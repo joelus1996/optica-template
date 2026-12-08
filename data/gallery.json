@@ -1,0 +1,38 @@
+[
+  {
+    "id": "g1",
+    "image_url": "/uploads/demo/1631729371254-42c2892f0e6e.webp",
+    "caption": "Nuestra tienda",
+    "sort_order": 1
+  },
+  {
+    "id": "g2",
+    "image_url": "/uploads/demo/1584036553516-bf83210aa16c.webp",
+    "caption": "Exhibición de monturas",
+    "sort_order": 2
+  },
+  {
+    "id": "g3",
+    "image_url": "/uploads/demo/1600180758890-6b94519a8ba6.webp",
+    "caption": "Colección de sol",
+    "sort_order": 3
+  },
+  {
+    "id": "g4",
+    "image_url": "/uploads/demo/1559028012-481c04fa702d.webp",
+    "caption": "Detalles",
+    "sort_order": 4
+  },
+  {
+    "id": "g5",
+    "image_url": "/uploads/demo/1612198188060-c7c2a3b66eae.webp",
+    "caption": "Atención personalizada",
+    "sort_order": 5
+  },
+  {
+    "id": "g6",
+    "image_url": "/uploads/demo/1625591339971-4c9a87a66871.webp",
+    "caption": "Laboratorio",
+    "sort_order": 6
+  }
+]

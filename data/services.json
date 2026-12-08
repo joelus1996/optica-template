@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sv1",
+    "title": "Examen visual",
+    "description": "Evaluación completa de tu salud visual realizada por optómetras certificados.",
+    "icon": "Eye",
+    "image_url": null,
+    "sort_order": 1,
+    "active": true
+  },
+  {
+    "id": "sv2",
+    "title": "Medición computarizada",
+    "description": "Autorefractómetro y queratómetro digital para una medida exacta.",
+    "icon": "ScanEye",
+    "image_url": null,
+    "sort_order": 2,
+    "active": true
+  },
+  {
+    "id": "sv3",
+    "title": "Adaptación de lentes",
+    "description": "Ajuste personalizado de monturas y lentes de contacto para máxima comodidad.",
+    "icon": "Glasses",
+    "image_url": null,
+    "sort_order": 3,
+    "active": true
+  },
+  {
+    "id": "sv4",
+    "title": "Reparación de monturas",
+    "description": "Soldadura, cambio de plaquetas, bisagras y tornillería en el día.",
+    "icon": "Wrench",
+    "image_url": null,
+    "sort_order": 4,
+    "active": true
+  },
+  {
+    "id": "sv5",
+    "title": "Lentes de medida",
+    "description": "Monofocales, bifocales y progresivos con filtros antirreflejo y blue cut.",
+    "icon": "Microscope",
+    "image_url": null,
+    "sort_order": 5,
+    "active": true
+  },
+  {
+    "id": "sv6",
+    "title": "Lentes de sol",
+    "description": "Modelos polarizados y con protección UV400 de las mejores marcas.",
+    "icon": "Sun",
+    "image_url": null,
+    "sort_order": 6,
+    "active": true
+  }
+]

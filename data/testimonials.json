@@ -1,0 +1,35 @@
+[
+  {
+    "id": "r1",
+    "name": "Liz E. M. de Aparicio",
+    "comment": "Si están buscando un lugar confiable para hacerse sus lentes, les recomiendo totalmente T&T. El proceso fue rápido, muy profesional y el personal se tomó el tiempo de explicarme qué era lo mejor para mi vista. Mis lentes quedaron perfectos y la relación calidad-precio es excelente. Son contar con lo duradero que han sido, ya más de dos años en uso y miren como están: perfectos. ¡Cinco estrellas bien merecidas!",
+    "photo_url": null,
+    "rating": 5,
+    "source": "local",
+    "date_label": "Hace un mes",
+    "sort_order": 1,
+    "active": true
+  },
+  {
+    "id": "r2",
+    "name": "Johana Seixas",
+    "comment": "¡Me encantaron mis lentes! Son tal y como los esperaba, tienen un diseño hermoso. El joven que me atendió es súper atento. Me asesoró para elegir los correctos. Estoy muy satisfecha con mi compra, además de que el tiempo en que están listos es súper rápido y te llegan bien protegidos. Sin duda, fue una excelente elección. ¡Los recomiendo al 100%! Mi experiencia fue muy grata. Volveré por mi cambio de lentes 🤓",
+    "photo_url": null,
+    "rating": 5,
+    "source": "local",
+    "date_label": "Hace un mes",
+    "sort_order": 2,
+    "active": true
+  },
+  {
+    "id": "r3",
+    "name": "Cesar Benavides",
+    "comment": "Excelente servicio. Me solucionaron un problema con la medida de mis lentes que me habían hecho mal en otro lugar. Tuvieron muchísima paciencia para revisar a detalle, cerciorarse de todo y explicarme exactamente dónde estaba la falla. Súper profesionales, muy recomendados.",
+    "photo_url": null,
+    "rating": 5,
+    "source": "local",
+    "date_label": "Hace un mes",
+    "sort_order": 3,
+    "active": true
+  }
+]

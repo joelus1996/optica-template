@@ -1,0 +1,26 @@
+[
+  {
+    "id": "s1",
+    "title": "Nueva colección",
+    "subtitle": "Monturas de diseño para cada estilo",
+    "image_url": "/uploads/demo/1574258495973-f010dfbb5371.webp",
+    "sort_order": 1,
+    "active": true
+  },
+  {
+    "id": "s2",
+    "title": "Lentes de sol",
+    "subtitle": "Protección UV400 con estilo",
+    "image_url": "/uploads/demo/1511499767150-a48a237f0083.webp",
+    "sort_order": 2,
+    "active": true
+  },
+  {
+    "id": "s3",
+    "title": "Examen visual",
+    "subtitle": "Tecnología computarizada de precisión",
+    "image_url": "/uploads/demo/1577803645773-f96470509666.webp",
+    "sort_order": 3,
+    "active": true
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "t1",
+    "name": "Teo",
+    "role": "Optómetra",
+    "bio": "Años de experiencia en salud visual.",
+    "photo_url": "/uploads/demo/1494790108377-be9c29b29330.webp",
+    "sort_order": 1,
+    "active": true
+  },
+  {
+    "id": "t2",
+    "name": "Lic. Tomás Torres",
+    "role": "Especialista en lentes de contacto",
+    "bio": "Experto en adaptación de lentes de contacto.",
+    "photo_url": "/uploads/demo/1507003211169-0a1dd7228f2d.webp",
+    "sort_order": 2,
+    "active": false
+  },
+  {
+    "id": "t3",
+    "name": "Carla Mendoza",
+    "role": "Asesora de imagen",
+    "bio": "Te ayuda a elegir la montura perfecta para tu rostro.",
+    "photo_url": "/uploads/demo/1438761681033-6461ffad8d80.webp",
+    "sort_order": 3,
+    "active": false
+  }
+]
