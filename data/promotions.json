@@ -1,12 +1,12 @@
 [
   {
     "id": "pr1",
-    "title": "2x1 en monturas seleccionadas",
-    "description": "Lleva dos monturas de la colección clásica y paga solo una.",
-    "banner_url": "/uploads/demo/1612817288484-6f916006741a.webp",
+    "title": "Tarjetas de regalos",
+    "description": "Promoción valida por compras de monofocales y monturas superiores o igual a 600 soles (monto total de la compra), en multifocales solo participan los digitales , dejando tu valoración escaneando nuestro código QR.\nPromoción no es valida con otras promociones y/o descuentos.\nPromoción valida hasta agotar stock",
+    "banner_url": "/uploads/promociones/mxgs1fb4-5651503a3ee4.webp",
     "start_date": "2026-12-02",
-    "end_date": "2027-01-01",
-    "active": false,
+    "end_date": null,
+    "active": true,
     "sort_order": 1
   },
   {
