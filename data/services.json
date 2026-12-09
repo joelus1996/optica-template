@@ -15,7 +15,7 @@
     "icon": "ScanEye",
     "image_url": null,
     "sort_order": 2,
-    "active": true
+    "active": false
   },
   {
     "id": "sv3",
@@ -38,7 +38,7 @@
   {
     "id": "sv5",
     "title": "Lentes de medida",
-    "description": "Monofocales, bifocales y progresivos con filtros antirreflejo y blue cut.",
+    "description": "Lentes monofocales, bifocales y progresivos con tecnología tradicional o digital, diseñados para ofrecer mayor comodidad y calidad visual.",
     "icon": "Microscope",
     "image_url": null,
     "sort_order": 5,
@@ -47,7 +47,7 @@
   {
     "id": "sv6",
     "title": "Lentes de sol",
-    "description": "Modelos polarizados y con protección UV400 de las mejores marcas.",
+    "description": "Modelos polarizados y con protección UV400 de calidad.",
     "icon": "Sun",
     "image_url": null,
     "sort_order": 6,

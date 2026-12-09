@@ -1,21 +1,21 @@
 [
   {
     "id": "t1",
-    "name": "Teo",
+    "name": "Teo Alvino Querevalú",
     "role": "Optómetra",
-    "bio": "Años de experiencia en salud visual.",
-    "photo_url": "/uploads/demo/1494790108377-be9c29b29330.webp",
+    "bio": "Optómetra con más de 12 años de experiencia en salud visual y cuidado integral de la visión.",
+    "photo_url": "/uploads/equipo/mxgmu62m-593b9de1d18a.webp",
     "sort_order": 1,
     "active": true
   },
   {
     "id": "t2",
-    "name": "Lic. Tomás Torres",
-    "role": "Especialista en lentes de contacto",
-    "bio": "Experto en adaptación de lentes de contacto.",
-    "photo_url": "/uploads/demo/1507003211169-0a1dd7228f2d.webp",
+    "name": "Paulo Godoy",
+    "role": "Asistente",
+    "bio": "Asistente de Optometría enfocado en acompañar y orientar a nuestros pacientes durante su atención visual.",
+    "photo_url": "/uploads/equipo/mxgo3c91-443b1681570c.webp",
     "sort_order": 2,
-    "active": false
+    "active": true
   },
   {
     "id": "t3",

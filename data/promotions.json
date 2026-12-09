@@ -11,11 +11,11 @@
   },
   {
     "id": "pr2",
-    "title": "Examen visual gratis",
-    "description": "Por la compra de tus lentes de medida, el examen visual es gratis.",
+    "title": "Medida de vista incluida",
+    "description": "Por la compra de tus monturas y lunas , la medida de vista y agudeza visual esta incluido.",
     "banner_url": "/uploads/demo/1614715838608-dd527c46231d.webp",
     "start_date": "2026-12-06",
-    "end_date": "2027-02-05",
+    "end_date": null,
     "active": true,
     "sort_order": 2
   }
