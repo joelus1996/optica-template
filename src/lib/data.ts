@@ -60,6 +60,8 @@ export const getSiteContent = cache(async (): Promise<SiteContent> => {
 });
 
 export function getSiteUrl(seo?: SeoSettings) {
-  const url = seo?.site_url || process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
-  return url.replace(/\/$/, "");
+  const url = (seo?.site_url || process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").trim();
+  // Acepta "www.dominio.com" sin protocolo; new URL() fallaría y rompería el build.
+  const withProtocol = /^https?:\/\//i.test(url) ? url : `https://${url}`;
+  return withProtocol.replace(/\/$/, "");
 }
