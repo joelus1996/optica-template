@@ -28,5 +28,15 @@
     "end_date": null,
     "active": true,
     "sort_order": 3
+  },
+  {
+    "id": "bc085cdecf52d8bf",
+    "title": "Sol afuera, protección para tus ojos todo el día.",
+    "description": "🌞\nDisfruta de tus nuevos lentes graduados con tecnología fotocromática, que se adaptan a la luz solar oscureciéndose automáticamente cuando más los necesitas.\n\n✅ Montura + lunas desde S/ 259.90\n✅ Mayor comodidad visual\n✅ Protección UV\n\nÓptica T&T, cuidando tu visión con la mejor tecnología.",
+    "banner_url": "/uploads/promociones/mxi2069p-57e2c5ef13ae.webp",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "active": true,
+    "sort_order": 4
   }
 ]
