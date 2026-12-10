@@ -38,7 +38,11 @@ export function About({ settings, team }: { settings: SiteSettings; team: TeamMe
                 <article key={m.id} className="group overflow-hidden rounded-3xl border bg-card shadow-sm transition-shadow hover:shadow-xl">
                   <div className="relative aspect-[4/3] overflow-hidden bg-muted">
                     {m.photo_url && (
-                      <SmartImage src={m.photo_url} alt={m.name} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                      <>
+                        {/* Blurred backdrop fills the frame so the full (zoomed-out) photo can be shown on top */}
+                        <SmartImage src={m.photo_url} alt="" aria-hidden fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="scale-110 object-cover opacity-60 blur-2xl" />
+                        <SmartImage src={m.photo_url} alt={m.name} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-contain transition-transform duration-500 group-hover:scale-105" />
+                      </>
                     )}
                   </div>
                   <div className="p-6">
