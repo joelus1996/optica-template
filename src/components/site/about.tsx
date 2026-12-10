@@ -16,7 +16,7 @@ export function About({ settings, team }: { settings: SiteSettings; team: TeamMe
             </div>
             <div className="glass absolute -right-4 -bottom-6 flex gap-6 rounded-2xl border p-5 shadow-xl sm:right-6">
               <Stat icon={Award} value={`${settings.years_experience ?? 0}+`} label="Años" />
-              <Stat icon={Users} value={`${((settings.happy_clients ?? 0) / 1000).toFixed(0)}k+`} label="Clientes" />
+              <Stat icon={Users} value={`${((settings.happy_clients ?? 0) / 1000).toFixed(0)}k+`} label="Pacientes" />
             </div>
           </div>
 

@@ -85,7 +85,8 @@ export interface Promotion {
   description: string | null;
   banner_url: string | null;
   start_date: string;
-  end_date: string;
+  /** null = sin fecha límite. */
+  end_date: string | null;
   active: boolean;
   sort_order: number;
 }

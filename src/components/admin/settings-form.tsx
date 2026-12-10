@@ -56,7 +56,7 @@ const SETTINGS_GROUPS: FieldGroup[] = [
       { name: "about_mission", label: "Misión", type: "textarea", rows: 3 },
       { name: "about_vision", label: "Visión", type: "textarea", rows: 3 },
       { name: "years_experience", label: "Años de experiencia", type: "number" },
-      { name: "happy_clients", label: "Clientes atendidos", type: "number" },
+      { name: "happy_clients", label: "Pacientes atendidos", type: "number" },
       { name: "about_image_url", label: "Imagen de la sección", type: "image", section: "nosotros", aspect: "aspect-[4/3]", maxWidth: 1600 },
     ],
   },

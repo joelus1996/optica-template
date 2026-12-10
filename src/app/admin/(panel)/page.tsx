@@ -26,7 +26,7 @@ export default async function DashboardPage() {
     { label: "Productos agotados", value: products.filter((p) => p.status === "agotado").length, hint: "Marcados como agotado", icon: PackageX, href: "/admin/productos" },
     {
       label: "Promociones vigentes",
-      value: promotions.filter((p) => p.active && p.start_date <= today && p.end_date >= today).length,
+      value: promotions.filter((p) => p.active && p.start_date <= today && (!p.end_date || p.end_date >= today)).length,
       hint: `${promotions.filter((p) => p.active && p.start_date > today).length} programadas`,
       icon: Megaphone,
       href: "/admin/promociones",

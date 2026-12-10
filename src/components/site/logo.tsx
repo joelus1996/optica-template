@@ -14,13 +14,13 @@ export function Logo({ business_name, logo_url, logo_dark_url, className, href =
           <SmartImage
             src={logo_url}
             alt={business_name}
-            width={160}
-            height={48}
+            width={200}
+            height={120}
             priority
-            className={cn("h-10 w-auto object-contain", logo_dark_url && "dark:hidden")}
+            className={cn("h-12 w-auto object-contain", logo_dark_url && "dark:hidden")}
           />
           {logo_dark_url && (
-            <SmartImage src={logo_dark_url} alt={business_name} width={160} height={48} className="hidden h-10 w-auto object-contain dark:block" />
+            <SmartImage src={logo_dark_url} alt={business_name} width={200} height={120} className="hidden h-12 w-auto object-contain dark:block" />
           )}
         </>
       ) : (

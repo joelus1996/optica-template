@@ -16,7 +16,7 @@ import type { Promotion } from "@/types";
 export function Promotions({ promotions: all, whatsapp, buildDate }: { promotions: Promotion[]; whatsapp: string | null; buildDate: string }) {
   const [today, setToday] = useState(buildDate);
   useEffect(() => setToday(todayISO()), []);
-  const promotions = all.filter((p) => p.start_date <= today && p.end_date >= today);
+  const promotions = all.filter((p) => p.start_date <= today && (!p.end_date || p.end_date >= today));
   if (promotions.length === 0) return null;
   return (
     <section id="promociones" className="bg-muted/40 py-20 sm:py-28">
@@ -32,7 +32,7 @@ export function Promotions({ promotions: all, whatsapp, buildDate }: { promotion
               )}
               <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
               <p className="mb-3 inline-flex w-fit items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs backdrop-blur-md">
-                <CalendarDays className="size-3.5" /> {formatDate(p.start_date)} – {formatDate(p.end_date)}
+                <CalendarDays className="size-3.5" /> {p.end_date ? `${formatDate(p.start_date)} – ${formatDate(p.end_date)}` : "Sin fecha límite"}
               </p>
               <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">{p.title}</h3>
               {p.description && <p className="mt-2 max-w-lg text-white/80">{p.description}</p>}

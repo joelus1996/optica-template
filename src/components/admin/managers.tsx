@@ -79,7 +79,7 @@ const productsConfig: CrudConfig = {
 function promoStatus(r: Row) {
   const today = todayISO();
   if (!r.active) return { label: "Inactiva", variant: "secondary" as const };
-  if ((r.end_date as string) < today) return { label: "Vencida", variant: "destructive" as const };
+  if (r.end_date && (r.end_date as string) < today) return { label: "Vencida", variant: "destructive" as const };
   if ((r.start_date as string) > today) return { label: "Programada", variant: "warning" as const };
   return { label: "Vigente", variant: "success" as const };
 }
@@ -92,16 +92,16 @@ const promotionsConfig: CrudConfig = {
   sortable: true,
   toggleField: "active",
   searchFields: ["title", "description"],
-  subtitle: (r) => `${formatDate(r.start_date as string)} – ${formatDate(r.end_date as string)}`,
+  subtitle: (r) => `${formatDate(r.start_date as string)} – ${r.end_date ? formatDate(r.end_date as string) : "Sin fecha límite"}`,
   badges: (r) => [promoStatus(r)],
-  validate: (v) => ((v.end_date as string) < (v.start_date as string) ? "La fecha fin debe ser posterior a la fecha inicio" : null),
+  validate: (v) => (v.end_date && (v.end_date as string) < (v.start_date as string) ? "La fecha fin debe ser posterior a la fecha inicio" : null),
   defaults: { title: "", description: "", banner_url: null, start_date: todayISO(), end_date: "", active: true },
   fields: [
     { name: "banner_url", label: "Banner (recomendado 1200×800)", type: "image", section: "promociones", aspect: "aspect-[3/2]" },
     { name: "title", label: "Título", type: "text", required: true, full: true },
     { name: "description", label: "Descripción", type: "textarea", rows: 3 },
     { name: "start_date", label: "Fecha inicio", type: "date", required: true },
-    { name: "end_date", label: "Fecha fin", type: "date", required: true },
+    { name: "end_date", label: "Fecha fin", type: "date", help: "Déjala vacía si la promoción no tiene fecha límite." },
     { name: "active", label: "Activa", type: "switch" },
   ],
 };

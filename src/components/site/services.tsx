@@ -8,7 +8,7 @@ export function Services({ services }: { services: Service[] }) {
   return (
     <section id="servicios" className="bg-muted/40 py-20 sm:py-28">
       <div className="container-page">
-        <SectionHeading eyebrow="Servicios" title="Todo para tu visión en un solo lugar" description="Profesionales certificados y tecnología de última generación." />
+        <SectionHeading eyebrow="Servicios" title="Todo para tu visión en un solo lugar" description="Profesionales certificados y lunas con tecnologia de última generación." />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => {
             const Icon = getServiceIcon(s.icon);

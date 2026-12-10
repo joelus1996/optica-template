@@ -124,11 +124,15 @@ const promotion = z
     description: optText(600),
     banner_url: optImage,
     start_date: date,
-    end_date: date,
+    end_date: z
+      .string()
+      .nullish()
+      .transform((v) => (v ? v : null))
+      .refine((v) => v === null || /^\d{4}-\d{2}-\d{2}$/.test(v), "Fecha no válida"),
     active: z.boolean(),
     sort_order: order,
   })
-  .refine((p) => p.end_date >= p.start_date, "La fecha fin debe ser posterior a la fecha inicio");
+  .refine((p) => p.end_date === null || p.end_date >= p.start_date,  "La fecha fin debe ser posterior a la fecha inicio");
 
 const galleryImage = z.object({ id, image_url: reqImage, caption: optText(160), sort_order: order });
 

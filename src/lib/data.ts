@@ -52,7 +52,7 @@ export const getSiteContent = cache(async (): Promise<SiteContent> => {
     services: services.filter((s) => s.active).sort(byOrder),
     products: products.filter((p) => p.active).sort(byOrder),
     // Se envían las promociones no vencidas; el navegador filtra con la fecha real del visitante.
-    promotions: promotions.filter((p) => p.active && p.end_date >= today).sort(byOrder),
+    promotions: promotions.filter((p) => p.active && (!p.end_date || p.end_date >= today)).sort(byOrder),
     gallery: [...gallery].sort(byOrder),
     team: team.filter((t) => t.active).sort(byOrder),
     testimonials: testimonials.filter((t) => t.active).sort(byOrder),
