@@ -18,5 +18,15 @@
     "end_date": null,
     "active": true,
     "sort_order": 2
+  },
+  {
+    "id": "71afe9f2394b4f6b",
+    "title": "Examenes de salud visual",
+    "description": "1) Agudeza visual\n2) Medida de la vista\n3) Fondo de ojo (oftalmoscopia directa)\n4) Descarte de catarata\n5) Descarte de ojo seco\n6) Despistaje de pterigion\nTodo por 50 soles",
+    "banner_url": "/uploads/promociones/mxhsbyuq-f7bbaa25ab3d.webp",
+    "start_date": "2026-12-10",
+    "end_date": null,
+    "active": true,
+    "sort_order": 3
   }
 ]
